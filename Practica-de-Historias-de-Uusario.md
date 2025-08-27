@@ -1,2 +1,8 @@
 |ID | Historia de Usuario | Criterios de Aceptación | Prioridad
--- | -- | -- | --|
+-- | -- | -- | --
+HU-01 | Como independiente, quiero inscribir mi servicio en el portal, para que los usuarios puedan encontrarme y contratarme. | - Registrar nombre, foto, años de experiencia, servicio (listado predefinido), teléfono y correo. - La información debe guardarse correctamente. | Alta
+HU-02 | Como usuario, quiero ver un listado en forma de galería con los servicios disponibles, para identificar rápidamente los independientes registrados. | - Cada tarjeta debe mostrar foto, nombre del independiente y servicio con ícono. - La galería debe cargarse al entrar al portal. | Alta
+HU-03 | Como usuario, quiero filtrar el listado por tipo de servicio, para encontrar más rápido el oficio que necesito. | - El sistema debe mostrar solo los independientes que presten el servicio seleccionado. | Media
+HU-04 | Como usuario, quiero consultar los detalles de un independiente haciendo clic en su tarjeta, para conocer más información sobre su servicio. | - La información debe abrirse en una nueva ventana. - Se deben mostrar todos los datos registrados del independiente. | Media
+HU-05 | Como independiente, quiero iniciar sesión en el portal, para poder modificar la información de mi registro cuando lo necesite. | - El login debe solicitar correo y contraseña. - Una vez autenticado, se deben poder actualizar los datos (foto, experiencia, contacto, etc.). | Alta
+HU-06 | Como usuario, quiero dejar un comentario en la ficha de un independiente, para compartir mi experiencia y que otros usuarios la vean. | - Para comentar debo ingresar un correo válido. - El comentario debe quedar visible en la información del independiente. | Baja
